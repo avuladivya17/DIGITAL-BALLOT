@@ -21,4 +21,4 @@ DIGITAL BALLOT is a secure and transparent Online Voting System.
 3. Run: python manage.py runserver
 4. Open browser and go to localhost
 
-Developed by Avuladivya17
+
